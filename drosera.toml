@@ -1,0 +1,17 @@
+ethereum_rpc = "https://ethereum-hoodi-rpc.publicnode.com"
+drosera_rpc = "https://relay.hoodi.drosera.io"
+eth_chain_id = 560048
+drosera_address = "0x91cB447BaFc6e0EA0F4Fe056F5a9b1F14bb06e5D"
+
+[traps]
+
+[traps.cross_chain_bridge]
+path = "out/CrossChainBridgeTrap.sol/CrossChainBridgeTrap.json"
+response_contract = "0x0000000000000000000000000000000000000000"
+response_function = "handleIncident(bytes)"
+cooldown_period_blocks = 5
+min_number_of_operators = 1
+max_number_of_operators = 3
+block_sample_size = 10
+private_trap = false
+whitelist = []
